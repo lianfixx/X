@@ -36,7 +36,7 @@ Lo que el texto debe cumplir:
 
 ## Pedir la acción sin anzuelo
 
-El anzuelo de interacción («RT y te mando…», «comenta X y te paso…», «like si…», «etiqueta a…») está entre las categorías de spam sin exención por tamaño de cuenta. No se usa nunca.
+El anzuelo de interacción («RT y te mando…», «comenta X y te paso…», «like si…», «etiqueta a…») no se usa nunca. Pedir likes, interacción o que lo compartan está entre las categorías de spam sin exención por tamaño de cuenta; desde el 25/11/2026, pedir respuestas o clics deja su propia etiqueta, que en un experimento de X hace que esas respuestas o clics dejen de contar ([algoritmo.md](algoritmo.md), «Anzuelo de interacción»).
 
 Sí vale decir para quién es el post y dejar que el lector decida: «Si conoces a alguien que está por firmar un contrato de renta, esto le sirve». Sí vale invitar al mensaje directo cuando hay algo real que conversar. No se promete un regalo a cambio de una acción.
 
