@@ -53,7 +53,7 @@ Detalle con archivo y línea en [algoritmo.md](algoritmo.md). Resumen:
 | «El shadowban existe», 54 reglas | La idea se sostiene, los números no: hoy son 40 reglas para todos y 26 más solo al recomendar a no seguidores (66). El archivo que cita el reporte ya no existe. |
 | El contenido crudo de IA se castiga | Confirmado con matiz: el modelo `llm_slop_user` etiqueta la cuenta **7 días**, no 30. |
 | Las respuestas «nunca se indexan» | Cambió: tienen índices propios cuando reciben likes; siguen fuera de Para ti para no seguidores. |
-| El anzuelo es la única categoría de spam sin exención | Son tres categorías sin exención, no una. |
+| El anzuelo es la única categoría de spam sin exención | Son tres categorías sin exención, no una (cuatro desde el 25/11/2026). |
 | «No castiga que lo hagas en español» | No hay filtro de idioma, pero el idioma del post y del lector sí son datos del modelo. |
 | Nunca acortadores de terceros | Sin sustento: el código juzga el destino final del enlace. |
 | Entrar a Under the Hood para el diagnóstico | Exige una cuenta de al menos un año y 10 posts al mes; una cuenta nueva no puede. |

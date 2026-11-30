@@ -2,6 +2,14 @@
 
 Lo más reciente arriba. Formato en `ia/PROTOCOLO.md`, sección 3.
 
+## 2026-11-30 · Revisión semanal del algoritmo: commit 52d4598 de X
+- Agente: Claude Code (tarea programada semanal, sesión en la nube)
+- Solicitud: tarea semanal de Emi (autorización permanente del 10/11/2026 para abrir el pull request, no para fusionarlo).
+- Cambios: X publicó commits del 11 al 25/11 (último `52d4598`). `pesos comparar` detectó 65 cambios: ningún peso cambió; hay parámetros e interruptores nuevos, casi todos experimentos apagados por defecto (modelo multiplicativo, factores por clase fuera de red, ventana de diversidad, quitar el valor de respuestas/compartir/clics a posts etiquetados, temas de lo visto, carrusel de video). Grox suma `SpamPromotesShares` a las categorías de spam sin exención y crea etiquetas `PromotesReplies`/`PromotesClicks`; el filtro de visibilidad usa etiquetas guardadas si falla la consulta; nuevos índices de video con IA y de videos populares (solo carrusel). `algoritmo.md` actualizado con sección de experimentos y citas de archivo y línea al commit nuevo; precisiones en `redaccion.md`, `playbook.md` y `video-santi.md`; `SKILL.md` 1.2.0 con `algoritmo_commit` 52d4598; `data/pesos.json` regenerado. Sin cambios en pilares, límites ni reglas.
+- Archivos: `skills/x-viral/SKILL.md`, `skills/x-viral/references/algoritmo.md`, `skills/x-viral/references/redaccion.md`, `skills/x-viral/references/playbook.md`, `skills/x-viral/references/video-santi.md`, `skills/x-viral/data/pesos.json` y este registro.
+- Verificación: diff `660cd74…52d4598` leído sin ejecutar código de X; cada afirmación afectada de `algoritmo.md` comprobada con archivo y línea (dos agentes de apoyo y comprobación directa); README sin «Notable Updates» nuevas; `pesos comparar` → sin cambios tras `extraer`; `python3 ia/verificar.py ci` → aprobado.
+- Pendiente: que Emi revise y fusione el pull request. La regla de contenido sensible «3 de 5 posts en 60 días» no se localizó en el código en esta revisión (tampoco en el commit anterior); conviene volver a verificarla.
+
 ## 2026-11-23 · Meme de la consulta de expedientes
 - Agente: Claude Code (sesión en la nube)
 - Solicitud: Emi, 23/11/2026, por la Matriz de Redes: «un meme perfecto para publicar en X»; eligió en este chat el concepto «el acuerdo».
