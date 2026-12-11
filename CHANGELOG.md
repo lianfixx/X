@@ -2,6 +2,14 @@
 
 Lo más reciente arriba. Formato en `ia/PROTOCOLO.md`, sección 3.
 
+## 2026-12-10 · Algoritmo de X por la API: X cambió y falta la llave de la API; le toca a la suscripción
+- Agente: GitHub Actions (workflow «algoritmo-api.yml», corrida 48679531428), sin modelo
+- Solicitud: revisión semanal del algoritmo de X por la vía API (Emi, 10/12/2026: «Arma los tres»).
+- Cambios: X en `26cc435747` contra `660cd7407c` guardado; 131 diferencias; costo 0.0000 USD. Motivo: falta el secreto ANTHROPIC_API_KEY en lianfixx/X.
+- Archivos: `automatizaciones/algoritmo-api.json` y este registro.
+- Verificación: `xviral.py pesos comparar` contra `xai-org/x-algorithm` → no_configurado.
+- Pendiente: la tarea de la suscripción hace la revisión completa como antes.
+
 ## 2026-12-10 · Revisión del algoritmo por la API, con relevo de la suscripción
 - Agente: Claude Code (claude-opus-5-5), subagente de la sesión que coordina los tres flujos por API
 - Solicitud: Emi, 10/12/2026, «Arma los tres» (radar de video, X y Cloudflare por la API, con la suscripción solo de respaldo); esta entrada es la parte de X. Transmitido por la sesión coordinadora.
