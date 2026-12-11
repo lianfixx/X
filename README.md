@@ -50,6 +50,7 @@ Python 3.9 o posterior, sin dependencias (probado con 3.9, 3.11, 3.12 y 3.13). S
 
 - La rama por defecto es `main`. Cada lunes, GitHub compara el código de X con lo guardado ([`algoritmo.yml`](.github/workflows/algoritmo.yml)) y marca en rojo si cambió algún parámetro, interruptor, archivo citado o sección de novedades. No vigila el resto del repositorio de X. GitHub pausa los workflows programados tras 60 días sin actividad en el repositorio.
 - Emi tiene además una tarea programada semanal en Claude (creada el 10/11/2026, lunes 12:47 del centro de México; vive en su cuenta de Claude, no en este repositorio) que hace la misma comparación y, si hay cambios, actualiza la skill y propone un pull request. Su primera ejecución es el 16/11/2026; hasta entonces no está probada.
+- Desde el 10/12/2026 esa revisión corre primero por la API de Claude ([`algoritmo-api.yml`](.github/workflows/algoritmo-api.yml), lunes 12:47): sin modelo si X no cambió y con Sonnet 5.5 solo si cambió. Deja su estado en `automatizaciones/algoritmo-api.json` y la tarea de la suscripción queda de respaldo. Detalle en [docs/relevo-api.md](docs/relevo-api.md).
 - Cada push pasa el control de [`control.yml`](.github/workflows/control.yml).
 
 ## Estado

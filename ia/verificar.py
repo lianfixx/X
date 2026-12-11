@@ -81,6 +81,7 @@ def ci() -> int:
 
     correr("pruebas de xviral", [sys.executable, "-m", "unittest", "discover", "-s", "skills/x-viral/scripts", "-p", "test_*.py"])
     correr("pruebas de verificar", [sys.executable, "-m", "unittest", "discover", "-s", "ia", "-p", "test_*.py"])
+    correr("pruebas de la vía API", [sys.executable, "-m", "unittest", "discover", "-s", "automatizaciones", "-p", "test_*.py"])
     correr("SKILL.md y puentes", [sys.executable, "ia/check_skill.py", *SKILLS])
     correr("pesos legibles", [sys.executable, "skills/x-viral/scripts/xviral.py", "pesos", "ver"])
     correr("perfil de la cuenta legible", [sys.executable, "skills/x-viral/scripts/xviral.py", "balance"])
