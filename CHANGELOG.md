@@ -2,6 +2,14 @@
 
 Lo más reciente arriba. Formato en `ia/PROTOCOLO.md`, sección 3.
 
+## 2026-12-14 · Algoritmo de X al commit 0045f53: cada lector contra sí mismo, etiquetas contra pedir respuestas o compartidos, y un solo post por foto o video
+- Agente: Claude Code (tarea programada «Revisión semanal del algoritmo de X (x-viral)»)
+- Solicitud: tarea semanal de Emi (autorización permanente para abrir el pull request, nunca para fusionarlo). La vía API quedó `no_configurado` el 10/12, así que la suscripción hizo la revisión completa.
+- Cambios: X pasó de `660cd74` (10/11) a `0045f53` (11/12/2026); `pesos comparar` → 132 diferencias, sin «Notable Updates» nuevas. Verificado en el código con archivo y línea: (1) `vm-ranker` calcula el puntaje (`ComputeValueModel = true`) y sus pesos ya coinciden con home-mixer (like 0.708, compartir 2.118, abrir 0.274, «no me interesa» −55.72 en los dos; antes −53.07 / −47.52). (2) Corrección por lector activa (`UserDebiasEnabled`, alfa 1.0) en like, respuesta, repost, cita, clic y compartir. (3) Etiquetas de Grox `PROMOTES_REPLIES`, `PROMOTES_SHARES` y `PROMOTES_CLICKS`: el ranker quita esas acciones del puntaje (activo por defecto); `SpamPromotesShares` además pone `SpamHighRecall`. (4) Deduplicación por contenido: mismo post, foto, video o archivo, uno por feed. (5) El empujón de arranque exige que el lector entienda el idioma del post. (6) Visibilidad: 41 reglas en Inicio y 66 en recomendaciones (una de apuestas por ley local entra, una de contenido sensible leve para usuarios nuevos sale); 22 filtros (uno nuevo, apagado). (7) Fallas de etiquetas: se usan las últimas guardadas. (8) Apagados: modo multiplicativo, peso por video completo, degradación por negatividad, crítico, ventana DPP. Se actualizaron todas las citas `archivo:línea` que se movieron. La skill sube a 1.2.0 y `algoritmo_commit` a `0045f53`. `xviral.py` vigila siete archivos de X más (corrección por lector, deduplicación, etiquetas de interacción, degradación por negatividad y descripciones de Under the Hood).
+- Archivos: `skills/x-viral/{SKILL.md,data/pesos.json,scripts/xviral.py}`, `skills/x-viral/references/{algoritmo.md,redaccion.md,playbook.md,video-santi.md}` y este registro.
+- Verificación: `xviral.py pesos extraer` y después `pesos comparar` contra `0045f53` → sin cambios; `python3 ia/verificar.py ci` → aprobado. Código de X leído, no ejecutado. Balance de pilares, límites y `ia/REGLAS.md` sin tocar.
+- Pendiente: que Emi revise y fusione el pull request. Los pull requests #1, #2 y #3 (revisiones del 16, 23 y 30/11 contra commits intermedios) quedan superados por este; cerrarlos lo decide Emi.
+
 ## 2026-12-10 · Algoritmo de X por la API: X cambió y falta la llave de la API; le toca a la suscripción
 - Agente: GitHub Actions (workflow «algoritmo-api.yml», corrida 48679531428), sin modelo
 - Solicitud: revisión semanal del algoritmo de X por la vía API (Emi, 10/12/2026: «Arma los tres»).

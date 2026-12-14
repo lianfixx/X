@@ -38,6 +38,8 @@ Lo que el texto debe cumplir:
 
 El anzuelo de interacción («RT y te mando…», «comenta X y te paso…», «like si…», «etiqueta a…») está entre las categorías de spam sin exención por tamaño de cuenta. No se usa nunca.
 
+Desde diciembre de 2026 hay un segundo freno: Grox puede marcar un post como hecho para provocar respuestas, compartidos o clics (`PROMOTES_REPLIES`, `PROMOTES_SHARES`, `PROMOTES_CLICKS`) y entonces esas acciones no cuentan al ordenarlo en Inicio; si es por compartidos, además sale de las recomendaciones a no seguidores ([algoritmo.md](algoritmo.md)). No hay que pedir «comenta…», «compártelo…» ni «abre el post…» como fórmula: la pregunta o la invitación tiene que nacer del contenido.
+
 Sí vale decir para quién es el post y dejar que el lector decida: «Si conoces a alguien que está por firmar un contrato de renta, esto le sirve». Sí vale invitar al mensaje directo cuando hay algo real que conversar. No se promete un regalo a cambio de una acción.
 
 ## Que no suene a IA
@@ -46,7 +48,7 @@ El código tiene un modelo con nombre propio para el texto de IA publicado en se
 
 Señales de las que avisa el validador: frases de relleno («en el mundo actual», «es importante destacar», «en resumen»), la fórmula «no es X, es Y», la raya larga, las listas con viñetas de emoji y más de dos hashtags. No detecta, y conviene quitar igual: tres adjetivos seguidos y los cierres con moraleja. Mejor: una frase que solo Emi diría, un detalle concreto, un número con su fuente.
 
-No reciclar: el código etiqueta los grupos de texto duplicado, y un post casi igual a otro tampoco le da nada nuevo a quien ya sigue a Emi. Para repetir una idea que funcionó, se escribe de nuevo con otro ángulo.
+No reciclar: el código etiqueta los grupos de texto duplicado, y un post casi igual a otro tampoco le da nada nuevo a quien ya sigue a Emi. Para repetir una idea que funcionó, se escribe de nuevo con otro ángulo. Lo mismo con la imagen o el video: desde diciembre de 2026, si dos posts llevan la misma foto o video (o el mismo archivo), o uno cita al otro, en cada feed solo aparece uno. Citarse a sí mismo para «revivir» un post no suma.
 
 ## El borrador
 
