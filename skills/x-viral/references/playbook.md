@@ -20,7 +20,7 @@ Adaptación del plan del video de Santi a una cuenta nueva, con tres pilares y c
 6. **Uno o dos posts originales al día, separados al menos cuatro horas.** El segundo post del mismo autor en un feed vale ×0.625 y el tercero ×0.4375.
 7. **Un tercio por pilar** y sin repetir pilar el mismo día. Ver [pilares.md](pilares.md).
 8. **Cada post busca una señal cara**: que lo manden a alguien, que respondan, que lo citen o que sigan a Emi. Ver [redaccion.md](redaccion.md).
-9. **Estar presente las dos primeras horas.** El empujón de arranque solo aplica a posts de menos de 2 horas y menos de 200 vistas en Inicio, y el sorteo favorece a los que tienen más likes por vista. Publicar cuando Emi puede quedarse a responder. **Criterio** sobre el horario: empezar por la mañana (7:30–9:00) y por la noche (19:30–21:30), hora del centro, y ajustar con las métricas.
+9. **Estar presente las dos primeras horas.** El empujón de arranque solo aplica a posts de menos de 2 horas y menos de 200 vistas en Inicio, y el sorteo favorece a los que tienen más likes por vista. Desde diciembre de 2026 solo se ofrece a lectores que entienden el idioma del post. Publicar cuando Emi puede quedarse a responder. **Criterio** sobre el horario: empezar por la mañana (7:30–9:00) y por la noche (19:30–21:30), hora del centro, y ajustar con las métricas.
 10. **El primer like no se fabrica.** Mandar el enlace a un grupo para que entren a dar like no cuenta: la acción debe ocurrir sobre el post servido en Inicio. Lo que sí funciona es tener seguidores reales a los que el post les aparezca. Por eso la fase 0.
 11. **Todo el valor en el post raíz.** Nada de hilos como formato base.
 
