@@ -1,17 +1,17 @@
 {
  "formato": "algoritmo-api-v1",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-15",
  "estado": "no_configurado",
  "motivo": "falta el secreto ANTHROPIC_API_KEY en lianfixx/X",
- "commit_x": "26cc435747",
+ "commit_x": "613091db28",
  "commit_guardado": "660cd7407c",
- "cambios": 131,
+ "cambios": 141,
  "modelo": "",
  "entrada": 0,
  "salida": 0,
  "costo_usd": 0.0,
  "max_usd": 1.0,
- "run_id": "48679531428",
+ "run_id": "49562791771",
  "rama": "",
  "pr": ""
 }
