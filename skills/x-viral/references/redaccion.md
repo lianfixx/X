@@ -9,7 +9,7 @@
 
 ## La pregunta que decide
 
-El código suma, para cada lector, el peso de cada acción por la probabilidad de que ese lector la haga. Las acciones que más pesan son las de mandar el post a otra persona y conversar. Antes de dar por bueno un borrador:
+El código suma, para cada lector, el peso de cada acción por la probabilidad de que ese lector la haga. Las acciones que más pesan son las de mandar el post a otra persona, citarlo y conversar. Antes de dar por bueno un borrador:
 
 - ¿Alguien copiaría el enlace o lo mandaría por mensaje a una persona concreta? ¿A quién y por qué?
 - ¿Alguien respondería algo que no sea «de acuerdo»?
@@ -30,13 +30,13 @@ Lo que el texto debe cumplir:
 - El valor completo va en el post raíz. Un hilo compite contra sí mismo: en cada feed sobrevive un solo post por conversación.
 - Post original siempre. Para comentar algo ajeno con alcance, cita (quote); el repost y la respuesta sirven para conversar, no para crecer.
 - Enlaces directos a la fuente. Abrir un enlace suma; lo que cuenta es la reputación del dominio de destino. Un acortador no se castiga en el código, pero le oculta al lector adónde lleva.
-- Video: una sola pieza y más de 10 segundos. Foto: propia.
+- Video: una sola pieza y más de 10 segundos, en buena resolución y sin marca de agua de otra app. Foto: propia; de la misma imagen sobrevive una sola copia por feed, así que un meme que ya circula compite con sus copias.
 - Los hashtags no suman ni restan en el código; se usan solo si aportan al lector.
 - 280 caracteres mientras la cuenta no tenga Premium (cada enlace cuenta 23 y cada emoji 2; el validador lo aproxima, X tiene la última palabra).
 
 ## Pedir la acción sin anzuelo
 
-El anzuelo de interacción («RT y te mando…», «comenta X y te paso…», «like si…», «etiqueta a…») está entre las categorías de spam sin exención por tamaño de cuenta. No se usa nunca.
+El anzuelo de interacción («RT y te mando…», «comenta X y te paso…», «like si…», «etiqueta a…») está entre las categorías de spam sin exención por tamaño de cuenta. No se usa nunca. Desde diciembre de 2026, además, si X lee un post como hecho para provocar respuestas, compartidos o clics, borra esas predicciones de su puntaje: pedirlas con insistencia anula justo lo que se buscaba.
 
 Sí vale decir para quién es el post y dejar que el lector decida: «Si conoces a alguien que está por firmar un contrato de renta, esto le sirve». Sí vale invitar al mensaje directo cuando hay algo real que conversar. No se promete un regalo a cambio de una acción.
 
