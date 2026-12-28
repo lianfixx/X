@@ -83,6 +83,8 @@ CITADOS = (
     "vm-ranker/scoring/debias.rs",
     "vm-ranker/scoring/content_dedup.rs",
     "home-mixer/scorers/vm_ranker_engagement_labels.rs",
+    "home-mixer/scorers/vm_ranker.rs",
+    "home-mixer/filters/licensed_gambling_content_filter.rs",
     "under-the-hood/strato/lib/underTheHoodLabels.strato",
     "visibility-filtering/rules/levels.rs",
     "abuse-enforcement-service/service-lib/rules/enforcement_user.yaml",

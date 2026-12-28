@@ -3,10 +3,10 @@ name: x-viral
 description: "Planear, redactar, revisar, publicar con aprobación (API oficial) y medir las publicaciones de Emi en X (@emilianomilla_) según el código público del algoritmo de X: estilo de vida y gym, IA + Derecho en México y opinión política, a partes iguales. Usar al pedir un post, tuit, hilo, cita, calendario o semana de contenido para X o Twitter, al revisar un borrador, al preguntar qué premia o castiga el algoritmo de X, al auditar la cuenta o sus métricas, al revisar si cambió el algoritmo, o al publicar en X un video de Vox Studio. No usar para producir videos (eso es vox-studio), ni para mensajes de WhatsApp o correo (estilo-emi), ni para otras redes."
 license: Uso personal de Emiliano García Milla. Sin licencia de reutilización para terceros.
 metadata:
-  version: "1.2.0"
-  release_date: "2026-12-21"
+  version: "1.2.1"
+  release_date: "2026-12-28"
   language: "es-MX"
-  algoritmo_commit: "706805e"
+  algoritmo_commit: "303c941"
 ---
 
 # x-viral
@@ -59,7 +59,7 @@ Para una semana: lo mismo con `xviral semana ARCHIVO`, que además valida cadenc
 
 ## Lo esencial del algoritmo
 
-Resumen de [algoritmo.md](references/algoritmo.md), verificado el 21/12/2026 (commit `706805e` de X):
+Resumen de [algoritmo.md](references/algoritmo.md), verificado el 28/12/2026 (commit `303c941` de X):
 
 - Para cada lector, X suma peso × probabilidad predicha de cada acción. Lo que más pesa: copiar el enlace (20), citar (7), responder y mandar por mensaje (5), seguir al autor (4). El like pesa menos de 1. Lo negativo pesa mucho más: reportar (−234), «no me interesa» (−61.8), silenciar (−58.8), bloquear (−31). Antes de sumar, X corrige la costumbre de cada lector (quien da like a todo cuenta menos).
 - Solo cuentan las acciones sobre posts vistos en Inicio. Mandar el enlace a un grupo para que den like no sirve.
