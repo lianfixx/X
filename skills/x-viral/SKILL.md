@@ -3,10 +3,10 @@ name: x-viral
 description: "Planear, redactar, revisar, publicar con aprobación (API oficial) y medir las publicaciones de Emi en X (@emilianomilla_) según el código público del algoritmo de X: estilo de vida y gym, IA + Derecho en México y opinión política, a partes iguales. Usar al pedir un post, tuit, hilo, cita, calendario o semana de contenido para X o Twitter, al revisar un borrador, al preguntar qué premia o castiga el algoritmo de X, al auditar la cuenta o sus métricas, al revisar si cambió el algoritmo, o al publicar en X un video de Vox Studio. No usar para producir videos (eso es vox-studio), ni para mensajes de WhatsApp o correo (estilo-emi), ni para otras redes."
 license: Uso personal de Emiliano García Milla. Sin licencia de reutilización para terceros.
 metadata:
-  version: "1.1.0"
-  release_date: "2026-11-10"
+  version: "1.2.0"
+  release_date: "2026-12-21"
   language: "es-MX"
-  algoritmo_commit: "660cd74"
+  algoritmo_commit: "706805e"
 ---
 
 # x-viral
@@ -59,15 +59,17 @@ Para una semana: lo mismo con `xviral semana ARCHIVO`, que además valida cadenc
 
 ## Lo esencial del algoritmo
 
-Resumen de [algoritmo.md](references/algoritmo.md), verificado el 10/11/2026:
+Resumen de [algoritmo.md](references/algoritmo.md), verificado el 21/12/2026 (commit `706805e` de X):
 
-- Para cada lector, X suma peso × probabilidad predicha de cada acción. Lo que más pesa: copiar el enlace (20), responder, mandar por mensaje y citar (5), seguir al autor (4). El like pesa menos de 1. Lo negativo pesa mucho más: reportar (−234), silenciar (−58.8), «no me interesa» (−53), bloquear (−31).
+- Para cada lector, X suma peso × probabilidad predicha de cada acción. Lo que más pesa: copiar el enlace (20), citar (7), responder y mandar por mensaje (5), seguir al autor (4). El like pesa menos de 1. Lo negativo pesa mucho más: reportar (−234), «no me interesa» (−61.8), silenciar (−58.8), bloquear (−31). Antes de sumar, X corrige la costumbre de cada lector (quien da like a todo cuenta menos).
 - Solo cuentan las acciones sobre posts vistos en Inicio. Mandar el enlace a un grupo para que den like no sirve.
 - Post original siempre. Respuestas y reposts casi no se recomiendan; la cita sí viaja.
 - El segundo post del día en un mismo feed vale ×0.625. Uno o dos al día, separados.
 - Ventanas: 2 horas para el empujón de arranque, 24 para los índices de descubrimiento, 48 como máximo en Para ti.
 - Seguirse mutuamente con quien conversa sube de 5 a 20 el peso de que esa persona responda.
 - Hay etiquetas de cuenta y de post (texto de IA, anzuelos, respuestas en ráfaga, dominios dudosos) que sacan los posts de las recomendaciones a quienes no siguen a Emi, sin que sus seguidores lo noten.
+- Si X lee un post como hecho para pedir respuestas, compartidos o clics, esas señales se borran de su puntaje. Se pide la acción sin anzuelo, o no se pide.
+- De la misma imagen, video o post citado sobrevive una sola copia por feed: medios propios, no los que ya circulan.
 - No hay castigo por enlaces ni por hashtags, ni hora dorada, ni ventaja por Premium en el ranking.
 
 ## Mantener al día
