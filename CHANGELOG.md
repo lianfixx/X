@@ -2,6 +2,14 @@
 
 Lo más reciente arriba. Formato en `ia/PROTOCOLO.md`, sección 3.
 
+## 2026-12-28 · Algoritmo de X por la API: el commit de X ya está en un pull request abierto
+- Agente: GitHub Actions (workflow «algoritmo-api.yml», corrida 52430218535), sin modelo
+- Solicitud: revisión semanal del algoritmo de X por la vía API (Emi, 10/12/2026: «Arma los tres»).
+- Cambios: X en `303c941ad2` contra `660cd7407c` guardado; 161 diferencias; costo 0.0000 USD. Pull request: https://github.com/lianfixx/X/pull/6.
+- Archivos: `automatizaciones/algoritmo-api.json` y este registro.
+- Verificación: `xviral.py pesos comparar` contra `xai-org/x-algorithm` → ya_en_pr.
+- Pendiente: que Emi revise y fusione el pull request abierto.
+
 ## 2026-12-21 · Algoritmo de X por la API: el commit de X ya está en un pull request abierto
 - Agente: GitHub Actions (workflow «algoritmo-api.yml», corrida 50940343692), sin modelo
 - Solicitud: revisión semanal del algoritmo de X por la vía API (Emi, 10/12/2026: «Arma los tres»).

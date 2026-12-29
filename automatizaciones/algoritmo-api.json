@@ -1,17 +1,17 @@
 {
  "formato": "algoritmo-api-v1",
- "fecha": "2026-12-21",
+ "fecha": "2026-12-28",
  "estado": "ya_en_pr",
  "motivo": "",
- "commit_x": "706805eb64",
+ "commit_x": "303c941ad2",
  "commit_guardado": "660cd7407c",
- "cambios": 147,
+ "cambios": 161,
  "modelo": "",
  "entrada": 0,
  "salida": 0,
  "costo_usd": 0.0,
  "max_usd": 1.0,
- "run_id": "50940343692",
- "rama": "claude/bold-rubin-q8l0bn",
- "pr": "https://github.com/lianfixx/X/pull/5"
+ "run_id": "52430218535",
+ "rama": "claude/algoritmo-303c941",
+ "pr": "https://github.com/lianfixx/X/pull/6"
 }
